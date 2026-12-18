@@ -1,0 +1,11 @@
+# Veritabani: kendi dosya yollarini ve gecmisini icerir, paylasilmamali
+*.db
+*.db-wal
+*.db-shm
+
+# Python'un otomatik olusturdugu dosyalar
+__pycache__/
+*.pyc
+
+# Editor ayarlari
+.vscode/
